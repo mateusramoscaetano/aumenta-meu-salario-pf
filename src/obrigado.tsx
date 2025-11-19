@@ -239,7 +239,7 @@ export function Obrigado() {
 
         <Attribute
           label="Vontade de se demitir"
-          value={`-${desireToQuit}%`}
+          value={desireToQuit === 0 ? "0%" : `-${desireToQuit}%`}
           color="red"
           show={showAtt3}
           showValue={showUp3}
@@ -247,7 +247,7 @@ export function Obrigado() {
 
         <Attribute
           label="Mau humor"
-          value={`-${mood}%`}
+          value={mood === 0 ? "0%" : `-${mood}%`}
           color="red"
           show={showAtt4}
           showValue={showUp4}
